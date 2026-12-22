@@ -2,9 +2,6 @@ name: Build Khalid Recomp unsigned IPA
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: read
